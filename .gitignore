@@ -1,0 +1,5 @@
+target/
+*.db
+*.class
+*.jar
+dependency-reduced-pom.xml
